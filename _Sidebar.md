@@ -1,4 +1,4 @@
----
+# ---
 
 <a class="link" href="/index">
   <p class="text">用户手册</p>
@@ -6,7 +6,7 @@
 
 ---
 
-<a class="link" href="/redstone">
+## <a class="link" href="/redstone">
   <p class="text">生电服务器</p>
 </a>
 
