@@ -1,4 +1,4 @@
-<a href="/index">用户手册</a>
+[用户手册](/index)
 
 <a href="/machine">机器说明</a>
 
