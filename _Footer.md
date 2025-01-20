@@ -1,1 +1,1 @@
-© 2025 AmzinCraft
+© 2025 [AmzinCraft](https://www.amzinmc.us.kg/). All rights reserved.
