@@ -1,4 +1,9 @@
-# 
+<style>
+a {
+text-decoration: none;
+}
+</style>
+
 <a href="/index">用户手册</a>
 
 <a href="/machine">机器说明</a>
