@@ -1,7 +1,9 @@
 ---
+
 <a class="link" href="/index">
   <p class="text">用户手册</p>
 </a>
+
 ---
 
 <a class="link" href="/redstone">
