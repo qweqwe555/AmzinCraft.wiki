@@ -1,17 +1,17 @@
 [用户手册](/index)
 
-<a href="/machine">机器说明</a>
+[机器说明](/machine)
 
 >      
-> <a href="/machine/001">刷石机</a>
+> [刷石机](/machine/001)
 >
-> <a href="/machine/002">高速熔炉</a>
+> [高速熔炉](/machine/002)
 >
-> <a href="/machine/003">刷沙机</a>
+> [刷沙机](/machine/003)
 >
-> <a href="/machine/004">混凝土固化机</a>
+> [混凝土固化机](/machine/004)
 >
-> <a href="/machine/005">刷铁机</a>
+> [刷铁机](/machine/005)
 >
 
 
