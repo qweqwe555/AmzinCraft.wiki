@@ -8,11 +8,6 @@ AmzinCraft 帮助手册
 
 ---
 
-<br />
-<NCard title="" link="/machine/">
-有不会使用的机器吗？请阅读这份使用手册,或许能帮到你。
-</NCard>
-
 如果服务器出现问题，请发邮件至 _razer555@126.com_
 机器报修请在QQ群里发送，格式为:(
 
